@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="730" viewBox="0 0 990 730">
+  <rect width="990" height="730" fill="#fff"/>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif" fill="#334155">
+    <text x="106" y="32" font-size="12">IP查询　 <tspan font-weight="700" fill="#111827">Claude AI IP 检测</tspan>　 IP评分　 GPT 检测　 网络连通　 DNS泄露　 WebRTC　 Cloudflare　 全球Ping　 服务状态</text>
+    <text x="106" y="79" font-size="24" font-weight="700" fill="#111827">Claude AI IP 风险检测</text>
+    <text x="106" y="107" font-size="12" fill="#64748b">检测当前 Claude AI 出口 IP 纯净度、风险、属性（住宅/机房/原生）、DNS、UDP、时区、指纹、历史和安全性</text>
+  </g>
+  <g fill="#fff" stroke="#d7dce2" stroke-width="1.2">
+    <rect x="106" y="126" width="258" height="120" rx="12"/><rect x="378" y="126" width="258" height="120" rx="12"/><rect x="650" y="126" width="257" height="120" rx="12"/>
+    <rect x="106" y="266" width="258" height="259" rx="12"/><rect x="378" y="266" width="258" height="259" rx="12"/><rect x="650" y="266" width="257" height="259" rx="12"/>
+    <rect x="106" y="545" width="258" height="183" rx="12"/><rect x="378" y="545" width="258" height="183" rx="12"/><rect x="650" y="545" width="257" height="183" rx="12"/>
+  </g>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif" font-size="11" fill="#667085">
+    <text x="130" y="158">中国出口IPv4</text><text x="402" y="158">☁ CLOUDFLARE 出口IP</text><text x="674" y="158">✳ CLAUDE AI出口IP</text>
+    <text x="130" y="196" font-size="18">🇺🇸</text><text x="402" y="196" font-size="18">🇺🇸</text><text x="674" y="196" font-size="18">🇺🇸</text>
+    <rect x="158" y="181" width="132" height="14" rx="3" fill="#c7cbd0"/><rect x="430" y="181" width="132" height="14" rx="3" fill="#c7cbd0"/><rect x="702" y="181" width="132" height="14" rx="3" fill="#c7cbd0"/>
+    <text x="130" y="218" fill="#111827">United States New Jersey Newark Comcast ...</text><text x="402" y="218" fill="#111827">United States New Jersey Newark Comcast ...</text><text x="674" y="218" fill="#111827">United States New Jersey Newark Comcast ...</text>
+    <text x="128" y="294" font-weight="700">CLAUDE AI信任评分 (TRUST SCORE)</text><text x="400" y="294" font-weight="700">CLAUDE AI出口IP 属性</text><text x="672" y="294" font-weight="700">CLAUDE AI出口IP安全检测</text>
+    <text x="212" y="352" font-size="21" fill="#16a765" font-weight="700">95</text><rect x="244" y="336" width="56" height="20" rx="10" fill="#c9f7e3"/><text x="253" y="350" fill="#16734b" font-size="9" font-weight="700">极度纯净</text>
+    <text x="190" y="376">该IP信誉极好</text><rect x="127" y="385" width="208" height="7" rx="4" fill="#21b26b"/><text x="128" y="409">0 高危</text><text x="298" y="409">100 可信</text><text x="128" y="444">Claude支持地区</text><text x="305" y="444" fill="#168653">正常</text>
+    <text x="398" y="337">地区</text><text x="524" y="337" fill="#111827" font-weight="700">United States</text><line x1="397" y1="350" x2="618" y2="350" stroke="#e3e6eb"/>
+    <text x="398" y="375">城市</text><text x="544" y="375" fill="#111827" font-weight="700">Newark</text><line x1="397" y1="389" x2="618" y2="389" stroke="#e3e6eb"/>
+    <text x="398" y="414">IP 属性</text><rect x="493" y="394" width="116" height="32" rx="5" fill="none" stroke="#ff5555" stroke-width="5"/><rect x="510" y="401" width="65" height="18" rx="9" fill="#c9f7e3"/><text x="519" y="414" fill="#16734b" font-size="9" font-weight="700">家庭住宅IP</text><text x="579" y="414" font-size="9">(Business)</text>
+    <line x1="397" y1="432" x2="618" y2="432" stroke="#e3e6eb"/><text x="398" y="457">ASN</text><text x="559" y="457" fill="#111827" font-weight="700">AS7922</text><line x1="397" y1="470" x2="618" y2="470" stroke="#e3e6eb"/><text x="398" y="495">运营商</text><text x="514" y="495" fill="#111827" font-weight="700">Comcast Cable</text><text x="514" y="511" fill="#111827" font-weight="700">Communications, LLC</text>
+    <text x="672" y="337">VPN</text><text x="838" y="337" fill="#168653">未检测到</text><line x1="672" y1="350" x2="885" y2="350" stroke="#e3e6eb"/><text x="672" y="375">代理 (Proxy)</text><text x="838" y="375" fill="#168653">未检测到</text><line x1="672" y1="389" x2="885" y2="389" stroke="#e3e6eb"/><text x="672" y="414">Tor</text><text x="838" y="414" fill="#168653">未检测到</text><line x1="672" y1="428" x2="885" y2="428" stroke="#e3e6eb"/><text x="672" y="453">机器人 (Crawler)</text><text x="848" y="453" fill="#168653">否</text><line x1="672" y1="467" x2="885" y2="467" stroke="#e3e6eb"/><text x="672" y="492">滥用记录</text><text x="830" y="492" fill="#168653">无记录</text>
+    <text x="128" y="574" font-weight="700">CLAUDE 可用性检测</text><text x="400" y="574" font-weight="700">DNS 泄露检测</text><text x="672" y="574" font-weight="700">WEBRTC UDP 泄露检测</text>
+    <text x="128" y="617">claude.ai</text><text x="294" y="617" fill="#168653">良好　302ms</text><line x1="127" y1="632" x2="342" y2="632" stroke="#e3e6eb"/><text x="128" y="659">anthropic.com</text><text x="294" y="659" fill="#c27611">较慢　1440ms</text><text x="128" y="700">Claude服务状态</text><text x="284" y="700" fill="#168653">全部服务正常</text>
+    <text x="400" y="617">状态</text><text x="529" y="617" fill="#168653">未检测到泄露</text><line x1="399" y1="632" x2="620" y2="632" stroke="#e3e6eb"/><text x="400" y="659">DNS 出口</text><text x="526" y="659">🇺🇸 ▰▰▰▰</text><text x="400" y="700">服务商</text><text x="571" y="700">Google</text>
+    <text x="672" y="617">状态</text><rect x="750" y="603" width="132" height="22" rx="11" fill="#c9f7e3"/><text x="760" y="618" fill="#16734b" font-weight="700" font-size="9">WebRTC 已禁用或无泄露</text>
+    <rect x="655" y="555" width="247" height="157" fill="none" stroke="#ff5555" stroke-width="5"/>
+    <text x="495" y="720" font-size="10" fill="#8b8b8b">示意截图 · IP 地址已隐去</text>
+  </g>
+</svg>

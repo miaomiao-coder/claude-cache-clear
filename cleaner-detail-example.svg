@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1246" height="830" viewBox="0 0 1246 830">
+  <rect width="1246" height="830" fill="#f8f7f5"/>
+  <rect width="1246" height="24" fill="#f4f3f1"/><circle cx="35" cy="8" r="7" fill="#ff6058"/><circle cx="60" cy="8" r="7" fill="#ffbd2e"/><circle cx="85" cy="8" r="7" fill="#28c840"/>
+  <text x="115" y="14" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#333">克劳德工作室清理助手</text>
+  <rect x="0" y="24" width="246" height="806" fill="#191816"/>
+  <rect x="24" y="56" width="44" height="44" rx="11" fill="#fff"/><text x="29" y="89" font-family="Arial,sans-serif" font-size="35" fill="#d97755">✳</text>
+  <text x="80" y="78" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#fff">克劳德工作室</text><text x="80" y="96" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="10" fill="#df8467">清理助手 · 非官方</text>
+  <rect x="14" y="135" width="211" height="47" rx="11" fill="#282622"/><rect x="14" y="147" width="3" height="23" rx="2" fill="#d97755"/>
+  <text x="34" y="164" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" fill="#e58a6c">⌁</text><text x="66" y="164" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#fff">清理中心</text>
+  <text x="33" y="218" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="18" fill="#e58a6c">◇</text><text x="66" y="218" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#bcb9b2">防封设置</text>
+  <text x="33" y="273" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="20" fill="#e58a6c">⇧</text><text x="66" y="273" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700" fill="#bcb9b2">软件更新</text>
+  <rect x="14" y="646" width="210" height="70" rx="13" fill="#201f1c" stroke="#393732"/><circle cx="36" cy="681" r="7" fill="#67c5b4"/><circle cx="36" cy="681" r="12" fill="#67c5b433"/>
+  <text x="52" y="674" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="11" fill="#a8a59d">当前系统</text><text x="52" y="696" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">macOS</text>
+  <rect x="14" y="726" width="210" height="55" rx="12" fill="#201f1c" stroke="#393732"/><text x="28" y="749" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="10" fill="#8dbcae">授权有效</text><text x="28" y="768" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="10" font-weight="700" fill="#eee">到期 2099年12月30日 16:00</text>
+  <text x="104" y="805" font-family="Arial,sans-serif" font-size="10" fill="#aaa69e">v2.3.7</text>
+  <text x="294" y="80" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#b84d31">LOCAL PRIVACY CONTROL</text>
+  <text x="294" y="128" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="39" fill="#1c1b19">本地状态，一眼看清</text>
+  <text x="294" y="158" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="15" fill="#66635d">全局搜索电脑本地磁盘中的 Claude 目标数据，通过结构校验后再执行清理。</text>
+  <rect x="1030" y="68" width="112" height="44" rx="9" fill="#fbfaf8" stroke="#ded8d0"/><text x="1050" y="96" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="700" fill="#292824">↻ 重新扫描</text>
+  <rect x="294" y="192" width="848" height="98" rx="13" fill="#f4efe7" stroke="#e2d8ca"/><rect x="294" y="192" width="4" height="98" rx="2" fill="#d97755"/><circle cx="329" cy="221" r="13" fill="#d97755"/><text x="325" y="226" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">!</text>
+  <text x="354" y="222" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#654538">这是本机清理工具，不是“防封”保证</text>
+  <text x="354" y="247" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="12" fill="#654538">它不会删除平台服务器端的安全记录，也不会改变账号资格。全局发现会检查所有本地磁盘，但仍跳过系统目录、程序目录、网络盘、</text>
+  <text x="354" y="269" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="12" fill="#654538">链接和软件自身目录，并要求 Claude 结构特征匹配。</text>
+  <rect x="294" y="314" width="848" height="87" rx="13" fill="#191816"/><text x="316" y="350" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">尚未选择可清理项目</text><text x="316" y="375" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="12" fill="#c8c4bd">0 项存在</text>
+  <rect x="882" y="335" width="135" height="44" rx="9" fill="#e7e1d9"/><text x="902" y="363" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#89847c">一键清理所选项</text>
+  <rect x="1026" y="335" width="94" height="44" rx="9" fill="#4b4843"/><text x="1044" y="363" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#9e9992">一键清理</text>
+  <rect x="294" y="461" width="848" height="186" rx="13" fill="#fffdfa" stroke="#e1d8cb"/>
+  <text x="316" y="494" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#b84d31">OPERATION RESULT</text>
+  <text x="316" y="530" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="24" fill="#25231f">清理完成</text>
+  <circle cx="1100" cy="502" r="19" fill="#fbfaf8" stroke="#ded8d0"/><text x="1094" y="509" font-family="Arial,sans-serif" font-size="22" fill="#444">×</text>
+  <rect x="316" y="553" width="803" height="40" rx="8" fill="#f5f1e9"/><text x="329" y="578" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#25231f">清除浏览器缓存与全部 Cookie</text><text x="1068" y="578" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#087d61">已清理</text>
+  <text x="317" y="620" font-family="'Microsoft YaHei',Arial,sans-serif" font-size="11" fill="#777169">7 项已永久清理，未创建恢复备份。</text>
+</svg>
