@@ -11,6 +11,8 @@
 
 ## 账号资源
 不同设备注册账号实体卡订阅、一卡一号、后续可原卡续费
+
 购买账号通道taobao:<img width="179" height="169" alt="image" src="https://github.com/user-attachments/assets/ab94b5be-9d4d-4556-93df-cb4ea7c6754e" />
-微信客服:<img width="888" height="1131" alt="81e8f96618054a337601361c1fdcaf98" src="https://github.com/user-attachments/assets/8c11fde7-8735-4fbb-b42a-8345eea3e9ed" />
+
+微信客服:<img width="179" height="180" alt="81e8f96618054a337601361c1fdcaf98" src="https://github.com/user-attachments/assets/8c11fde7-8735-4fbb-b42a-8345eea3e9ed" />
 
