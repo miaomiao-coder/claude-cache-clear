@@ -5,14 +5,16 @@
 ### 👉本机清理不能解除服务端封禁，也不能保证避免再次封号，只是降低被再次封号的风险。 
 
 ## 做什么
-傻瓜式一键安装
-遍历本地数据，自行选择清理数据
-配置环境防止泄露dns、安装插件
+- 傻瓜式一键安装
+
+- 遍历本地数据，自行选择清理数据
+
+- 配置环境防止泄露dns、安装插件
 
 ## 账号资源
-使用不同设备进行注册账号、实体卡订阅、一卡一号、后续可原卡续费
+- 使用不同设备进行注册账号、实体卡订阅、一卡一号、后续可原卡续费
 
-购买账号通道taobao:<img width="179" height="169" alt="image" src="https://github.com/user-attachments/assets/ab94b5be-9d4d-4556-93df-cb4ea7c6754e" />
+- 购买账号通道taobao:<img width="179" height="169" alt="image" src="https://github.com/user-attachments/assets/ab94b5be-9d4d-4556-93df-cb4ea7c6754e" />
 
-微信客服:<img width="179" height="180" alt="81e8f96618054a337601361c1fdcaf98" src="https://github.com/user-attachments/assets/8c11fde7-8735-4fbb-b42a-8345eea3e9ed" />
+- 微信客服:<img width="179" height="180" alt="81e8f96618054a337601361c1fdcaf98" src="https://github.com/user-attachments/assets/8c11fde7-8735-4fbb-b42a-8345eea3e9ed" />
 
